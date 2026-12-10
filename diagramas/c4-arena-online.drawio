@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="arena" name="Arena Online">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1460" pageHeight="850" grid="1" gridSize="10" background="#F4F7FA">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" value="Arena Online" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;fontSize=46;fontStyle=1;fontColor=#192C43;" vertex="1" parent="1">
+          <mxGeometry x="70" y="32" width="900" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitulo" value="C4 · Diagrama de contêineres" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;fontSize=22;fontColor=#415872;" vertex="1" parent="1">
+          <mxGeometry x="72" y="94" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="limite" value="" style="fillColor=none;dashed=1;strokeColor=#8398AE;strokeWidth=2;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="96" y="316" width="1268" height="447" as="geometry" />
+        </mxCell>
+        <mxCell id="sistema" value="Arena Online · sistema de software" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#415872;" vertex="1" parent="1">
+          <mxGeometry x="122" y="333" width="520" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="legenda" value="As setas indicam a direção. As ligações em verde trocam dados durante a partida." style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;fontSize=14;fontColor=#415872;" vertex="1" parent="1">
+          <mxGeometry x="70" y="794" width="1190" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="jogador" value="&lt;span style='font-size:14px;color:#415872'&gt;Pessoa&lt;/span&gt;&lt;br&gt;&lt;b style='font-size:22px;color:#192C43'&gt;Jogador&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:14px;color:#415872'&gt;Entra na fila e joga a partida&lt;/span&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;rounded=1;arcSize=9;align=left;spacingLeft=18;strokeWidth=2;strokeColor=#8299AF;fillColor=#EDF2F7;" vertex="1" parent="1">
+          <mxGeometry x="565" y="159" width="330" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente" value="&lt;span style='font-size:14px;color:#415872'&gt;Contêiner · aplicativo nativo&lt;/span&gt;&lt;br&gt;&lt;b style='font-size:22px;color:#192C43'&gt;Cliente do jogo&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:14px;color:#415872'&gt;Captura comandos e mostra o estado da partida&lt;/span&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;rounded=1;arcSize=9;align=left;spacingLeft=18;strokeWidth=2;strokeColor=#698DB0;fillColor=#EAF2FC;" vertex="1" parent="1">
+          <mxGeometry x="527" y="381" width="406" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="matchmaking" value="&lt;span style='font-size:14px;color:#415872'&gt;Contêiner · serviço HTTP&lt;/span&gt;&lt;br&gt;&lt;b style='font-size:22px;color:#192C43'&gt;Matchmaking&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:14px;color:#415872'&gt;Agrupa jogadores e escolhe a sala por região&lt;/span&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;rounded=1;arcSize=9;align=left;spacingLeft=18;strokeWidth=2;strokeColor=#8299AF;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="157" y="626" width="350" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="partida" value="&lt;span style='font-size:14px;color:#415872'&gt;Contêiner · servidor dedicado&lt;/span&gt;&lt;br&gt;&lt;b style='font-size:22px;color:#192C43'&gt;Servidor de partida&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:14px;color:#415872'&gt;Valida ações e calcula o estado do jogo&lt;/span&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;rounded=1;arcSize=9;align=left;spacingLeft=18;strokeWidth=2;strokeColor=#619386;fillColor=#E9F5F0;" vertex="1" parent="1">
+          <mxGeometry x="953" y="626" width="350" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="ligacao-1" edge="1" style="edgeStyle=orthogonalEdgeStyle;jettySize=auto;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#496782;strokeWidth=2;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" parent="1" source="jogador" target="cliente">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rotulo-1" value="Entra na fila e joga" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=center;fontSize=15;fontColor=#496782;" vertex="1" parent="1">
+          <mxGeometry x="722" y="279" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ligacao-2" edge="1" style="edgeStyle=orthogonalEdgeStyle;jettySize=auto;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#496782;strokeWidth=2;exitX=0.16502463054187191;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" parent="1" source="cliente" target="matchmaking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="594" y="549" />
+              <mxPoint x="332" y="549" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rotulo-2" value="Fila e endereço · HTTPS" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=center;fontSize=15;fontColor=#496782;" vertex="1" parent="1">
+          <mxGeometry x="336" y="516" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ligacao-3" edge="1" style="edgeStyle=orthogonalEdgeStyle;jettySize=auto;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#496782;strokeWidth=2;exitX=1.0;exitY=0.4807692307692308;exitPerimeter=0;entryX=0.0;entryY=0.4807692307692308;entryPerimeter=0;" parent="1" source="matchmaking" target="partida">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rotulo-3" value="Aloca a sala · HTTPS interno" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=center;fontSize=15;fontColor=#496782;" vertex="1" parent="1">
+          <mxGeometry x="605" y="641" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ligacao-4" edge="1" style="edgeStyle=orthogonalEdgeStyle;jettySize=auto;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#246C62;strokeWidth=2;exitX=0.8694581280788177;exitY=1.0;exitPerimeter=0;entryX=0.6485714285714286;entryY=0.0;entryPerimeter=0;" parent="1" source="cliente" target="partida">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="540" />
+              <mxPoint x="1180" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rotulo-4" value="Envia comandos · UDP" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=center;fontSize=15;fontColor=#246C62;" vertex="1" parent="1">
+          <mxGeometry x="905" y="509" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ligacao-5" edge="1" style="edgeStyle=orthogonalEdgeStyle;jettySize=auto;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#246C62;strokeWidth=2;exitX=0.2714285714285714;exitY=0.0;exitPerimeter=0;entryX=0.6724137931034483;entryY=1.0;entryPerimeter=0;" parent="1" source="partida" target="cliente">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1048" y="582" />
+              <mxPoint x="800" y="582" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rotulo-5" value="Envia estado · UDP" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;strokeColor=none;fillColor=none;align=center;fontSize=15;fontColor=#246C62;" vertex="1" parent="1">
+          <mxGeometry x="797" y="589" width="250" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
